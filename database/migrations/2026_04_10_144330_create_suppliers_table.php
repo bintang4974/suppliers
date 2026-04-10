@@ -13,7 +13,19 @@ return new class extends Migration
     {
         Schema::create('suppliers', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('contact_email')->nullable();
+            $table->string('location')->nullable();
+            $table->string('material_certifications')->nullable();
+            $table->date('last_audit_date')->nullable();
+            $table->enum('status', ['active', 'inactive'])->default('active');
             $table->timestamps();
+            $table->softDeletes();
+
+            // Indexes
+            $table->index('name');
+            $table->index('status');
+            $table->index('created_at');
         });
     }
 
