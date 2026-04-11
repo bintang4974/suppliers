@@ -7,8 +7,8 @@ A web-based management system for Cross-Laminated Timber (CLT) suppliers, layup 
 ## Setup
 
 ```bash
-git clone <your-repo-url>
-cd candidate-test-feature-test
+git clone https://github.com/bintang4974/suppliers.git
+cd suppliers
 
 composer install
 npm install
