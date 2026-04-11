@@ -56,7 +56,7 @@ class ImportExportController extends Controller
 
         $request->validate([
             'import_data' => ['required', 'array'],
-            'strategy' => ['required', 'in:overwrite,skip,duplicate,reject'],
+            'strategy' => ['required', 'in:overwrite,skip,duplicate,reject,manual'],
             'dry_run' => ['boolean'],
             'resolutions' => ['nullable', 'array'],
         ]);
